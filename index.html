@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My TodoList</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>📝 待办事项</h1>
+            <p class="stats" id="taskCount">0 个待完成</p>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="添加新任务..." aria-label="任务内容">
+                <button id="addBtn">添加</button>
+            </div>
+            <div class="options-row">
+                <select id="prioritySelect" class="priority-select" aria-label="优先级">
+                    <option value="">无优先级</option>
+                    <option value="high">高优先级</option>
+                    <option value="medium">中优先级</option>
+                    <option value="low">低优先级</option>
+                </select>
+                <input type="date" id="dueDateInput" class="date-input" aria-label="截止日期">
+            </div>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="active">未完成</button>
+                <button class="filter-btn" data-filter="done">已完成</button>
+            </div>
+            <ul id="taskList"></ul>
+            <div class="footer">
+                <span></span>
+                <button id="clearBtn" style="display:none">清空已完成</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
